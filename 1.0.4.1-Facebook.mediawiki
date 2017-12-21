@@ -1,0 +1,8 @@
+### Facebook
+
+The Facebook provider expects two parameters in its config input. The appId and appSecret of the facebook app that corresponds to the application.
+
+```java
+appConfig.getString("faceBookAppId");
+appConfig.getString("faceBookAppSecret");
+```
